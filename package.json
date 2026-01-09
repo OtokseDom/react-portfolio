@@ -1,6 +1,6 @@
 {
-	"homepage": "https://OtokseDom.github.io/react-portfolio",
-	"name": "react-portfolio",
+	"homepage": "https://OtokseDom.github.io/Portfolio",
+	"name": "portfolio",
 	"version": "0.1.0",
 	"private": true,
 	"dependencies": {
@@ -50,6 +50,6 @@
 		]
 	},
 	"devDependencies": {
-		"gh-pages": "^6.1.1"
+		"gh-pages": "^6.3.0"
 	}
 }

@@ -8,9 +8,9 @@ import TrackVisibility from "react-on-screen";
 export const Banner = () => {
 	const [loopNum, setLoopNum] = useState(0);
 	const [isDeleting, setIsDeleting] = useState(false);
-	const toRotate = ["Full Stack Developer", "Project Manager", "UI/UX Designer"];
+	const toRotate = ["Web Developer", "Software Developer", "UI/UX Designer", "Project Manager"];
 	const [text, setText] = useState("");
-	const [delta, setDelta] = useState(100 - Math.random() * 100);
+	const [delta, setDelta] = useState(50 - Math.random() * 50);
 	const period = 1500;
 	const [activeLink, setActiveLink] = useState("home");
 	const onUpdateActiveLink = (value) => {
