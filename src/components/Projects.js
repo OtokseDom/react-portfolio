@@ -23,7 +23,7 @@ import projImg4_1 from "../assets/img/project-management/Dashboard.png";
 import projImg4_2 from "../assets/img/project-management/Calendar.png";
 import projImg4_3 from "../assets/img/project-management/Week-View.png";
 import projImg4_4 from "../assets/img/project-management/Kanban.png";
-import projImg4_5 from "../assets/img/project-management/Task-List.png";
+import projImg4_5 from "../assets/img/project-management/Epic.png";
 import projImg4_6 from "../assets/img/project-management/User-Profile.png";
 import "animate.css";
 import TrackVisibility from "react-on-screen";
@@ -34,31 +34,37 @@ export const Projects = () => {
 			title: "Dashboard",
 			description: "Overall organizational project summary and statistics",
 			imgUrl: projImg4_1,
+			images: [projImg4_1, projImg4_2, projImg4_3, projImg4_4, projImg4_5, projImg4_6],
 		},
 		{
 			title: "Calendar View",
 			description: "Calendar view of tasks per user",
 			imgUrl: projImg4_2,
+			images: [projImg4_2, projImg4_3, projImg4_4, projImg4_5, projImg4_6, projImg4_1],
 		},
 		{
 			title: "Week View",
 			description: "Week view of tasks per user",
 			imgUrl: projImg4_3,
+			images: [projImg4_3, projImg4_4, projImg4_5, projImg4_6, projImg4_1, projImg4_2],
 		},
 		{
 			title: "Kanban Board",
 			description: "Drag-and-Drop kanban board for tasks",
 			imgUrl: projImg4_4,
+			images: [projImg4_4, projImg4_5, projImg4_6, projImg4_1, projImg4_2, projImg4_3],
 		},
 		{
-			title: "Task List",
-			description: "Task list with filter, list view, and datatable view",
+			title: "Epic",
+			description: "Collection of projects and tasks",
 			imgUrl: projImg4_5,
+			images: [projImg4_5, projImg4_6, projImg4_1, projImg4_2, projImg4_3, projImg4_4],
 		},
 		{
 			title: "User Profile",
 			description: "User specific reports and information",
 			imgUrl: projImg4_6,
+			images: [projImg4_6, projImg4_1, projImg4_2, projImg4_3, projImg4_4, projImg4_5],
 		},
 	];
 	const projects2 = [
@@ -66,31 +72,37 @@ export const Projects = () => {
 			title: "Log In Page",
 			description: "Authentication with Google OAuth integration",
 			imgUrl: projImg1,
+			images: [projImg1, projImg2, projImg3, projImg4, projImg5, projImg6],
 		},
 		{
 			title: "Home Page",
 			description: "Announcement and Graphical Reports. There's dark mode too!",
 			imgUrl: projImg2,
+			images: [projImg2, projImg3, projImg4, projImg5, projImg6, projImg1],
 		},
 		{
 			title: "Research List",
 			description: "Datatable.JS table with filter and export filtered as XLSX file",
 			imgUrl: projImg3,
+			images: [projImg3, projImg4, projImg5, projImg6, projImg1, projImg2],
 		},
 		{
 			title: "Add Research From",
 			description: "Validated in frontend and backend. Select2 package for dropdowns and multi-select inputs",
 			imgUrl: projImg4,
+			images: [projImg4, projImg5, projImg6, projImg1, projImg2, projImg3],
 		},
 		{
 			title: "Activity Logs",
 			description: "Monitoring user activities with update details",
 			imgUrl: projImg5,
+			images: [projImg5, projImg6, projImg1, projImg2, projImg3, projImg4],
 		},
 		{
 			title: "Settings",
 			description: "For dynamically managing contents and information that appears on selections and displays",
 			imgUrl: projImg6,
+			images: [projImg6, projImg1, projImg2, projImg3, projImg4, projImg5],
 		},
 	];
 	const projects3 = [
@@ -98,31 +110,37 @@ export const Projects = () => {
 			title: "Landing Page",
 			description: "Overview, Top Destinations, Top Tour Operators, Footer",
 			imgUrl: projImg2_1,
+			images: [projImg2_1, projImg2_2, projImg2_3, projImg2_4, projImg2_5, projImg2_6],
 		},
 		{
 			title: "Destinations Page & Details Page",
 			description: "List of destinations with rating and heart feature.",
 			imgUrl: projImg2_2,
+			images: [projImg2_2, projImg2_3, projImg2_4, projImg2_5, projImg2_6, projImg2_1],
 		},
 		{
 			title: "Add Destination Form",
 			description: "Multi-step form with Google Maps API for pinning location",
 			imgUrl: projImg2_3,
+			images: [projImg2_3, projImg2_4, projImg2_5, projImg2_6, projImg2_1, projImg2_2],
 		},
 		{
 			title: "Rating",
 			description: "Star rating with image attachmet",
 			imgUrl: projImg2_4,
+			images: [projImg2_4, projImg2_5, projImg2_6, projImg2_1, projImg2_2, projImg2_3],
 		},
 		{
 			title: "Admin Page",
 			description: "Reports, Destination/Tour Opeator Management, Requests Handling, Activity Logs",
 			imgUrl: projImg2_5,
+			images: [projImg2_5, projImg2_6, projImg2_1, projImg2_2, projImg2_3, projImg2_4],
 		},
 		{
 			title: "Chat System",
 			description: "Chat with registered users, color theme and dark mode",
 			imgUrl: projImg2_6,
+			images: [projImg2_6, projImg2_1, projImg2_2, projImg2_3, projImg2_4, projImg2_5],
 		},
 	];
 	const projects4 = [
@@ -130,31 +148,37 @@ export const Projects = () => {
 			title: "Sign In Page",
 			description: "With restore database feature, sign up, and forgot password option",
 			imgUrl: projImg3_1,
+			images: [projImg3_1, projImg3_2, projImg3_3, projImg3_4, projImg3_5, projImg3_6],
 		},
 		{
 			title: "Home Page",
 			description: "Dashboard with reports of current/other event",
 			imgUrl: projImg3_2,
+			images: [projImg3_2, projImg3_3, projImg3_4, projImg3_5, projImg3_6, projImg3_1],
 		},
 		{
 			title: "Attendance Page",
 			description: "Searches by student no. which enables/disables time-in/time-out button based on their attendance",
 			imgUrl: projImg3_3,
+			images: [projImg3_3, projImg3_4, projImg3_5, projImg3_6, projImg3_1, projImg3_2],
 		},
 		{
 			title: "Attendance Records",
 			description: "List of attendance of specific event with report generation",
 			imgUrl: projImg3_4,
+			images: [projImg3_4, projImg3_5, projImg3_6, projImg3_1, projImg3_2, projImg3_3],
 		},
 		{
 			title: "Student Records",
 			description: "List of registered students with reprot generation",
 			imgUrl: projImg3_5,
+			images: [projImg3_5, projImg3_6, projImg3_1, projImg3_2, projImg3_3, projImg3_4],
 		},
 		{
 			title: "Student Registration",
 			description: "Form for adding a student into the system",
 			imgUrl: projImg3_6,
+			images: [projImg3_6, projImg3_1, projImg3_2, projImg3_3, projImg3_4, projImg3_5],
 		},
 	];
 
