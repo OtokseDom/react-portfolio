@@ -1,6 +1,6 @@
 {
-	"homepage": "https://OtokseDom.github.io/react-portfolio",
-	"name": "react-portfolio",
+	"homepage": "https://OtokseDom.github.io/Portfolio",
+	"name": "portfolio",
 	"version": "0.1.0",
 	"private": true,
 	"dependencies": {
@@ -11,7 +11,7 @@
 		"animate.css": "^4.1.1",
 		"bootstrap": "^5.3.3",
 		"cors": "^2.8.5",
-		"express": "^4.19.2",
+		"express": "^4.22.1",
 		"nodemailer": "^6.9.13",
 		"react": "^18.3.1",
 		"react-bootstrap": "^2.10.2",
