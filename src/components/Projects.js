@@ -266,7 +266,10 @@ export const Projects = () => {
 								<Tab.Pane eventKey="third">
 									<Row>
 										<Col xs={12}>
-											<p className="justify-content-center align-items-center mt-0">Lakbay Agapay: Tourism Website (Capstone)</p>
+											<p className="d-flex flex-column justify-content-center align-items-center mt-0">
+												Lakbay Agapay: Tourism Website (Capstone)
+												<span className="fs-6 text-secondary">Made with Laravel</span>
+											</p>
 										</Col>
 										{projects3.map((project, index) => {
 											return <ProjectCard key={index} {...project} />;
@@ -276,7 +279,10 @@ export const Projects = () => {
 								<Tab.Pane eventKey="fourth">
 									<Row>
 										<Col xs={12}>
-											<p className="justify-content-center align-items-center mt-0">Event Attendance System (Academic Requirement)</p>
+											<p className="d-flex flex-column justify-content-center align-items-center mt-0">
+												Event Attendance System (Academic Requirement)
+												<span className="fs-6 text-secondary">Made with VB.NET</span>
+											</p>
 										</Col>
 										{projects4.map((project, index) => {
 											return <ProjectCard key={index} {...project} />;
