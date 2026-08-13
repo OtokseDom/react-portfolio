@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/Portfolio/static/css/main.bcfb0985.css",
-    "main.js": "/Portfolio/static/js/main.012e5970.js",
+    "main.css": "/Portfolio/static/css/main.2e80970a.css",
+    "main.js": "/Portfolio/static/js/main.eda366ba.js",
     "static/js/453.ace21015.chunk.js": "/Portfolio/static/js/453.ace21015.chunk.js",
     "static/media/banner-bg.png": "/Portfolio/static/media/banner-bg.2d3eaeca421a228e9db2.png",
     "static/media/Project2-1.png": "/Portfolio/static/media/Project2-1.594032ead16b7a956c85.png",
@@ -27,9 +27,6 @@
     "static/media/Project3-6.png": "/Portfolio/static/media/Project3-6.ba68769dcdfadfb4ac36.png",
     "static/media/Project3-1.png": "/Portfolio/static/media/Project3-1.760f154e56b164a6d39f.png",
     "static/media/Project2-6.png": "/Portfolio/static/media/Project2-6.f23756c85526606c69dd.png",
-    "static/media/meter1.png": "/Portfolio/static/media/meter1.af0046d523170c601d06.png",
-    "static/media/meter3.png": "/Portfolio/static/media/meter3.148b87fdc3fae77846af.png",
-    "static/media/meter2.png": "/Portfolio/static/media/meter2.fb596654a64d71c2eec3.png",
     "static/media/contact-img.png": "/Portfolio/static/media/contact-img.27d0a5f3e2603afe7814.png",
     "static/media/Dashboard.png": "/Portfolio/static/media/Dashboard.c7b57ae283383ff8be06.png",
     "static/media/Kanban.png": "/Portfolio/static/media/Kanban.f1db932cf97e43166732.png",
@@ -43,16 +40,28 @@
     "static/media/revicons.eot": "/Portfolio/static/media/revicons.a77de540a38981833f9e.eot",
     "static/media/revicons.ttf": "/Portfolio/static/media/revicons.57fd05d4ae650374c8de.ttf",
     "static/media/revicons.woff": "/Portfolio/static/media/revicons.e8746a624ed098489406.woff",
+    "static/media/php.svg": "/Portfolio/static/media/php.bf6243b5212d81aaf1245fc2826551fd.svg",
+    "static/media/rest-api.svg": "/Portfolio/static/media/rest-api.b0ea1303e2bcc9f1452953991ae37a93.svg",
+    "static/media/aws.svg": "/Portfolio/static/media/aws.b6a223a18ab9f53bbbf741396aac2f4a.svg",
+    "static/media/postman.svg": "/Portfolio/static/media/postman.4f13d94619e491aa4cfa8ca9492ed110.svg",
+    "static/media/codex.svg": "/Portfolio/static/media/codex.8f7c200f3ba0a3749c7bb753f4b51e85.svg",
+    "static/media/dotnetcore.svg": "/Portfolio/static/media/dotnetcore.015330fad44a0f3cbc5cb0c95353daf0.svg",
+    "static/media/mysql.svg": "/Portfolio/static/media/mysql.60ec33723e9b175cb9581651f672b3fe.svg",
+    "static/media/react.svg": "/Portfolio/static/media/react.4e0c97009b885bfa75c5412262a46f5f.svg",
+    "static/media/laravel.svg": "/Portfolio/static/media/laravel.97997b4ecb7fb0b888d54f6d1b048ed6.svg",
+    "static/media/csharp.svg": "/Portfolio/static/media/csharp.4b8080ff785d7bd4f1b95178568e9ba1.svg",
     "index.html": "/Portfolio/index.html",
+    "static/media/tailwind.svg": "/Portfolio/static/media/tailwind.8b3f5baf8ad130d320c59560114d0684.svg",
     "static/media/nav-icon1.svg": "/Portfolio/static/media/nav-icon1.721d5414c26365f117e71d46b6641cb2.svg",
+    "static/media/opencode.svg": "/Portfolio/static/media/opencode.82b5288785780d52dfad0d9cbd7d4775.svg",
     "static/media/nav-icon4.svg": "/Portfolio/static/media/nav-icon4.25722877d7266d9f8c789ef4b2b5ba67.svg",
     "static/media/nav-icon2.svg": "/Portfolio/static/media/nav-icon2.178f497aa17b70c42df2a1a8c926ed01.svg",
-    "main.bcfb0985.css.map": "/Portfolio/static/css/main.bcfb0985.css.map",
-    "main.012e5970.js.map": "/Portfolio/static/js/main.012e5970.js.map",
+    "main.2e80970a.css.map": "/Portfolio/static/css/main.2e80970a.css.map",
+    "main.eda366ba.js.map": "/Portfolio/static/js/main.eda366ba.js.map",
     "453.ace21015.chunk.js.map": "/Portfolio/static/js/453.ace21015.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.bcfb0985.css",
-    "static/js/main.012e5970.js"
+    "static/css/main.2e80970a.css",
+    "static/js/main.eda366ba.js"
   ]
 }
