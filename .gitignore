@@ -21,3 +21,12 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Agent contexts
+.agent
+.agents
+.gemini
+.gsd
+COMMIT-CHEATSHEET.md
+GSD-STYLE.md
+PROJECT_RULES.md
