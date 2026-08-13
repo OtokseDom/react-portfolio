@@ -1,33 +1,54 @@
 import { Container, Row, Col } from "react-bootstrap";
 import Carousel from "react-multi-carousel";
 import "react-multi-carousel/lib/styles.css";
-import meter1 from "../assets/img/meter1.png"; //95
-import meter2 from "../assets/img/meter2.png"; //80
-import meter3 from "../assets/img/meter3.png"; //90
+import php from "../assets/img/tech/php.svg";
+import laravel from "../assets/img/tech/laravel.svg";
+import csharp from "../assets/img/tech/csharp.svg";
+import dotnetcore from "../assets/img/tech/dotnetcore.svg";
+import mysql from "../assets/img/tech/mysql.svg";
+import react from "../assets/img/tech/react.svg";
+import restApi from "../assets/img/tech/rest-api.svg";
+import tailwind from "../assets/img/tech/tailwind.svg";
+import postman from "../assets/img/tech/postman.svg";
+import codex from "../assets/img/tech/codex.svg";
+import opencode from "../assets/img/tech/opencode.svg";
+import aws from "../assets/img/tech/aws.svg";
 import colorSharp from "../assets/img/color-sharp.png";
-import "animate.css";
-import TrackVisibility from "react-on-screen";
 
 export const Skills = () => {
 	const responsive = {
 		superLargeDesktop: {
-			// the naming can be any, depends on you.
 			breakpoint: { max: 4000, min: 3000 },
 			items: 5,
 		},
 		desktop: {
 			breakpoint: { max: 3000, min: 1024 },
-			items: 3,
+			items: 4,
 		},
 		tablet: {
 			breakpoint: { max: 1024, min: 464 },
-			items: 2,
+			items: 3,
 		},
 		mobile: {
 			breakpoint: { max: 464, min: 0 },
-			items: 1,
+			items: 2,
 		},
 	};
+
+	const skills = [
+		{ name: "PHP", logo: php },
+		{ name: "Laravel", logo: laravel },
+		{ name: "C#", logo: csharp },
+		{ name: ".NET Core", logo: dotnetcore },
+		{ name: "MySQL", logo: mysql },
+		{ name: "React", logo: react },
+		{ name: "REST API", logo: restApi },
+		{ name: "Tailwind CSS", logo: tailwind },
+		{ name: "Postman", logo: postman },
+		// { name: "Codex", logo: codex },
+		// { name: "Opencode", logo: opencode },
+		{ name: "AWS", logo: aws },
+	];
 
 	return (
 		<section className="skill" id="skills">
@@ -38,60 +59,12 @@ export const Skills = () => {
 							<h2>Skills</h2>
 							<p>Full Stack Development, Data Structures, API Design, UI/UX Design, Deployment, Project Management</p>
 							<Carousel responsive={responsive} infinite={true} className="skill-slider">
-								<div className="item justify-content-center align-items-center d-flex flex-column gap-3">
-									<TrackVisibility>
-										{({ isVisible }) => <img src={meter3} alt="meter" className={isVisible ? "animate__animated animate__rotateIn" : ""} />}
-									</TrackVisibility>
-									{/* <div
-										className={`border border-5 rounded-circle justify-content-center align-items-center d-flex font-weight-bold fs-3 ${"animate__animated animate__rotateIn"}`}
-										style={{ width: "50%", aspectRatio: "1/1" }}
-									>
-										85%
-									</div> */}
-									<h5>PHP - Laravel</h5>
-								</div>
-								<div className="item">
-									<TrackVisibility>
-										{({ isVisible }) => <img src={meter3} alt="meter" className={isVisible ? "animate__animated animate__rotateIn" : ""} />}
-									</TrackVisibility>
-									<h5>React</h5>
-								</div>
-								<div className="item">
-									<TrackVisibility>
-										{({ isVisible }) => <img src={meter1} alt="meter" className={isVisible ? "animate__animated animate__rotateIn" : ""} />}
-									</TrackVisibility>
-									<h5>MySQL</h5>
-								</div>
-								<div className="item">
-									<TrackVisibility>
-										{({ isVisible }) => <img src={meter3} alt="meter" className={isVisible ? "animate__animated animate__rotateIn" : ""} />}
-									</TrackVisibility>
-									<h5>Git</h5>
-								</div>
-								<div className="item">
-									<TrackVisibility>
-										{({ isVisible }) => <img src={meter1} alt="meter" className={isVisible ? "animate__animated animate__rotateIn" : ""} />}
-									</TrackVisibility>
-									<h5>Tailwind CSS</h5>
-								</div>
-								<div className="item">
-									<TrackVisibility>
-										{({ isVisible }) => <img src={meter3} alt="meter" className={isVisible ? "animate__animated animate__rotateIn" : ""} />}
-									</TrackVisibility>
-									<h5>Bootstrap</h5>
-								</div>
-								<div className="item">
-									<TrackVisibility>
-										{({ isVisible }) => <img src={meter1} alt="meter" className={isVisible ? "animate__animated animate__rotateIn" : ""} />}
-									</TrackVisibility>
-									<h5>Figma</h5>
-								</div>
-								<div className="item">
-									<TrackVisibility>
-										{({ isVisible }) => <img src={meter1} alt="meter" className={isVisible ? "animate__animated animate__rotateIn" : ""} />}
-									</TrackVisibility>
-									<h5>Postman</h5>
-								</div>
+								{skills.map((skill, index) => (
+									<div key={index} className="item justify-content-center align-items-center d-flex flex-column gap-3">
+										<img src={skill.logo} alt={skill.name} />
+										<h5>{skill.name}</h5>
+									</div>
+								))}
 							</Carousel>
 						</div>
 					</Col>
